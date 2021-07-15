@@ -4,15 +4,19 @@
 
 ## Programacion a Objetos
 
-### Docente: Ingeniero Rene Elizalde  
+Docente: Ingeniero Rene Elizalde  
 
-### Alumno: Jandri Giovanni Villavicencio
+Alumno: Jandri Giovanni Villavicencio
 
-### Fecha: 15/07/2021
+Fecha: 15/07/2021
 
-### Periodo: Abril 2021 – Agosto 2021 
+Periodo: Abril 2021 – Agosto 2021 
 
 ### 1. Consultar a nivel de conceptos y ejemplos el uso de Interfaces en Java
 
 * ¿Qué es una interfaz en java?
+
+Una interfaz en su definición más sencilla se la puede establecer como un conjunto de métodos abstractos y propiedades constantes, además son parcialmente muy similares sintácticamente a una clase abstracta, en esta se pueden especificar uno o más métodos que no posean cuerpo es decir que solo sirven como modelo, diciéndonos así que es lo que debemos hacer pero no como hacerlo. 
+
+Para implementar una interfaz, una clase debe proporcionar un cuerpo (implementación) para el método descrito por la interfaz. Cada clase es libre de determinar sus propios detalles de implementación. Dos clases pueden implementar la misma interfaz de diferentes formas, pero cada clase aún admite el mismo conjunto de métodos. Por lo tanto, el código con conocimientos de interfaz puede usar objetos de cualquier clase porque las interfaces de estos objetos son las mismas.
 
