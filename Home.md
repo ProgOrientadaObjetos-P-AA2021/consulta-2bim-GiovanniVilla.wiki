@@ -101,7 +101,8 @@ public interface IOperation3Service {
 
 Y el cliente solo va a implementar la interfaz que necesita: 
 
-`public class Client1 implements IOperation1Service {    
+`public class Client1 implements IOperation1Service {
+
     @Override 
     public boolean op1(){
          //code
