@@ -30,4 +30,11 @@ Forma general en la que se se construye una interfaz:
 
 ![](https://i1.wp.com/dcodingames.com/wp-content/uploads/2020/03/clase_interfaz.fw_.png?w=1183&ssl=1)
 
+### Ejemplos: 
+
+La interfaz del siguiente ejemplo contiene 2 atributos constantes  en este caso NUMERO1 y NUMERO2. Se puede diferenciar que un atributo declarado como "final" y otro no, pues bien, aunque no se lo ponga, java nos lo incluye implícitamente, con lo cual, aunque o esté puesto, sigue siendo "final". También se pueden diferenciar 4 métodos. Esta establecido que los métodos de una interfaz deben ser "public" y "abstract", en este ejemplo no constan, ya que, como en el caso de los atributos, java nos pone los métodos "public" y "abstract" implícitamente.
+
+![](http://1.bp.blogspot.com/-Wwrwmqqfn8E/UGxfK-Naf5I/AAAAAAAAAXg/Mn_WTUgmh5o/s400/Interfaces1.jpg)
+
+
 
