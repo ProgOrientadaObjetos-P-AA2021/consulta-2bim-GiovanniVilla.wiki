@@ -20,3 +20,14 @@ Una interfaz en su definición más sencilla se la puede establecer como un conj
 
 Para implementar una interfaz, una clase debe proporcionar un cuerpo (implementación) para el método descrito por la interfaz. Cada clase es libre de determinar sus propios detalles de implementación. Dos clases pueden implementar la misma interfaz de diferentes formas, pero cada clase aún admite el mismo conjunto de métodos. Por lo tanto, el código con conocimientos de interfaz puede usar objetos de cualquier clase porque las interfaces de estos objetos son las mismas.
 
+Una interfaz puede parecer similar a una clase abstracta, pero existen una serie de diferencias entre una interfaz y una clase abstracta:
+* Todos los métodos de una interfaz se declaran implícitamente como abstractos y públicos
+* Una clase abstracta no puede implementar los métodos declarados como abstractos, una interfaz no puede implementar ningún método (ya que todos son abstractos)
+* Una interfaz no declara variables de instancia
+* Una clase abstracta pertenece a una jerarquía de clases mientras que una interfaz no pertenece a una jerarquía de clases 
+
+Forma general en la que se se construye una interfaz: 
+
+![](https://i1.wp.com/dcodingames.com/wp-content/uploads/2020/03/clase_interfaz.fw_.png?w=1183&ssl=1)
+
+
